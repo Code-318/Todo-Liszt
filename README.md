@@ -1,6 +1,6 @@
 # Todo-Liszt
-A simple Android TODO list
+A simple Android TODO list - Only on Android device
 
 ## Download
 
-[Download Todo Liszt for Android](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/releases/latest/download/app-release.apk)
+[Download Todo Liszt for Android](https://github.com/Code-318/Todo-Liszt/releases/latest/download/app-release.apk)
